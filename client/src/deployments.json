@@ -1,0 +1,9 @@
+{
+  "networks": {
+    "1337": {
+      "SupplyChain": {
+        "address": "0x56944aa4c7E64E3410acE1C2f6Fa7FeF7c00c424"
+      }
+    }
+  }
+}
